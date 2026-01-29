@@ -106,7 +106,7 @@
                     <i class="bi bi-clock me-2"></i>
                     <div>
                       <small class="text-muted">Open Daily</small>
-                      <div class="fw-medium">11:00 AM - 10:30 PM</div>
+                      <div class="fw-medium">8:00 AM - 10:30 PM</div>
                     </div>
                   </div>
                   <div class="info-item d-flex align-items-center">
@@ -877,7 +877,7 @@
 
     </section><!-- /Chefs Section -->
 
-    <!-- Book A Table Section -->
+    <!-- PLACING AN ORDER Section -->
     <section id="book-a-table" class="book-a-table section">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -886,9 +886,9 @@
           <div class="col-lg-6 reservation-form-col" data-aos="fade-right" data-aos-delay="200">
             <div class="reservation-form-container">
               <div class="form-header content">
-                <span class="subtitle">Make a Reservation</span>
-                <h3>Reserve Your Table Today</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras eget eros vitae magna eleifend lacinia a eget nisl.</p>
+                <span class="subtitle">Place an Order</span>
+                <h3>Order Now!</h3>
+                <p>Order now, savor soon.</p>
               </div>
 
               <form action="forms/book-a-table.php" method="post" role="form" class="php-email-form">
@@ -902,28 +902,13 @@
                     <input type="text" id="phone" class="form-control" name="phone" placeholder="Your Phone" required="">
                   </div>
                   <div class="col-12 form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" class="form-control" name="email" placeholder="Your Email" required="">
+                    <label for="h.address">Home Address</label>
+                    <input type="text" id="h.address" class="form-control" name="h.address" placeholder="e.g. B67" required="">
                   </div>
+
                   <div class="col-12 form-group">
-                    <label for="people">Number of People</label>
-                    <select name="people" id="people" class="form-select" required="">
-                      <option value="">Select guests</option>
-                      <option value="1">1 Person</option>
-                      <option value="2">2 People</option>
-                      <option value="3">3 People</option>
-                      <option value="4">4 People</option>
-                      <option value="5">5 People</option>
-                      <option value="6">6+ People</option>
-                    </select>
-                  </div>
-                  <div class="col-12 form-group">
-                    <label for="date">Reservation Date</label>
-                    <input type="date" id="date" name="date" class="form-control" required="">
-                  </div>
-                  <div class="col-12 form-group">
-                    <label for="time">Reservation Time</label>
-                    <input type="time" id="time" class="form-control" name="time" required="">
+                    <label for="dish">Dish of Choice</label>
+                    <input type="text" id="dish" name="dish" class="form-control" required="">
                   </div>
 
                   <div class="col-12 form-group">
@@ -935,11 +920,11 @@
                 <div class="my-3">
                   <div class="loading">Loading</div>
                   <div class="error-message"></div>
-                  <div class="sent-message">Your booking request was sent. We will call back or send an Email to confirm your reservation. Thank you!</div>
+                  <div class="sent-message">Your order request was sent. Sit tight! Your delicious order is on its way. Thank you!</div>
                 </div>
 
                 <div class="text-center">
-                  <button type="submit" class="btn-book-table">Confirm Reservation</button>
+                  <button type="submit" class="btn-book-table">Order</button>
                 </div>
               </form>
             </div>
@@ -961,8 +946,8 @@
                     </div>
                     <div class="info-text">
                       <h5>Opening Hours</h5>
-                      <p>Mon - Fri: 11:00 AM - 11:00 PM<br>
-                        Sat - Sun: 10:00 AM - 12:00 AM</p>
+                      <p>Mon - Fri: 8:00 AM - 11:00 PM<br>
+                        Sat - Sun: 8:00 AM - 12:00 AM</p>
                     </div>
                   </div>
 
@@ -972,7 +957,7 @@
                     </div>
                     <div class="info-text">
                       <h5>Our Location</h5>
-                      <p>5625 Riverside Avenue<br>Newport, RI 02840</p>
+                      <p>360 Apartments, Syokimau<br>Phase 1, Shop G20</p>
                     </div>
                   </div>
 
@@ -992,16 +977,16 @@
                     </div>
                     <div class="info-text">
                       <h5>Email Us</h5>
-                      <p>reservations@example.com</p>
+                      <p>kibandaskifoodcourt@gmail.com</p>
                     </div>
                   </div>
                 </div>
 
                 <div class="reservation-cta" data-aos="fade-up" data-aos-delay="500">
                   <h5>Prefer to call?</h5>
-                  <a href="tel:+14015558792" class="phone-button">
+                  <a href="tel:+254710383975" class="phone-button">
                     <i class="bi bi-telephone-fill"></i>
-                    Call for Reservations
+                    Call for deliveries
                   </a>
                 </div>
               </div>
